@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo-light.png" alt="ScratchSmith logo: a black cat with one amber and one cyan eye and a claw scratch" height="160">
+  </picture>
+</p>
+
 # ScratchSmith 🎧🔨
 
 **Free tools for DJs, forged by a DJ.**
