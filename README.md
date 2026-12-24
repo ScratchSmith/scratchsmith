@@ -1,44 +1,67 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-    <img src="assets/logo-light.png" alt="ScratchSmith logo: a black cat with one amber and one cyan eye and a claw scratch" height="160">
+    <img src="assets/logo-light.png" alt="ScratchSmith logo: a black cat with one amber eye, one cyan eye and a claw scratch" height="210">
   </picture>
 </p>
 
-# ScratchSmith 🎧🔨
+<h1 align="center">ScratchSmith</h1>
 
-**Free tools for DJs, forged by a DJ.**
-Small, focused Windows apps that fix the annoying parts of preparing a set — so you can spend more time digging and mixing.
+<p align="center"><b>You bring the music. I'll sharpen the tools.</b></p>
 
-[Instagram](https://www.instagram.com/scratch.smith/) · [X](https://x.com/ScratchSmith_)
+<p align="center">
+  <a href="https://www.instagram.com/scratch.smith/">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://x.com/ScratchSmith_">X</a> &nbsp;·&nbsp;
+  <a href="README.es.md">Léelo en español</a>
+</p>
 
----
+<br>
 
-### 🛠️ On the anvil
+## ฅ^•ﻌ•^ฅ &nbsp; Hey, come on in
 
-| Tool | What it does | Status |
-|---|---|---|
-| **CDJ Converter** | Turns your Rekordbox playlists into a USB that older CDJs can read (MP3/WAV), without touching your library | 🔧 Coming soon |
-| **Quality Analyzer** | Spots fake FLAC/WAV files (upscaled from MP3) and tells you how much a file lost when it was converted | 🔧 Coming soon |
-| **Doujin Digger** | Finds doujin and indie music by style and builds listening lists from it | 🔧 Coming soon |
+I'm a DJ, and I make small Windows apps for the part of DJing nobody claps for: **everything that happens before you press play.**
 
-### ✅ Our rules
+You know the feeling. The USB that worked at home and won't load in the booth. The "lossless" track that sounds suspiciously flat. The night you sat down to dig for music and ended up fighting with files instead.
 
-- **Clean:** every tool is written from scratch, and all third-party parts respect their licenses.
-- **Respectful:** no tools for ripping or downloading music you don't own. Support the artists.
-- **Private:** your library stays on your computer. No accounts, no tracking.
+I got tired of it too, so I started building my own fixes. This is where I'll share them with you.
 
----
+<br>
 
-<details>
-<summary>🇪🇸 En español</summary>
+## ⋆˚✿˖° &nbsp; What's on the workbench
 
-**Herramientas gratuitas para DJs, forjadas por un DJ.**
-Programas pequeños para Windows que resuelven lo pesado de preparar una sesión, para que dediques más tiempo a buscar música y pinchar.
+**Nothing to download just yet.** These three are in the works, and each one will land here when I'd trust it with my own set.
 
-- **CDJ Converter:** pasa tus playlists de Rekordbox a un USB que leen los CDJ antiguos (MP3/WAV), sin tocar tu biblioteca.
-- **Quality Analyzer:** detecta FLAC/WAV falsos (sacados de un MP3) y te dice cuánta calidad perdió un archivo al convertirlo.
-- **Doujin Digger:** busca música doujin e independiente por estilo y te prepara listas para escucharla.
+### 🔍 Quality Analyzer
+> *"Is this FLAC really a FLAC?"*
 
-Todas limpias de licencias, sin descargadores de música y sin recoger tus datos.
-</details>
+Drop in your tracks and see which ones look like an MP3 wearing a lossless costume. It can also show you roughly how much you lose when you convert a file, so you can decide with your eyes open.
+
+### 💿 CDJ Converter
+> *"It played fine at home..."*
+
+Pick your Rekordbox playlists and get copies that older CDJs can actually read. Your original files stay exactly as they are.
+
+### 🌸 Doujin Digger
+> *"I want more like this, but I don't know where to look."*
+
+Search doujin and indie music by style, find new artists, and build listening lists from what you like.
+
+<br>
+
+## ₍^. .^₎⟆ &nbsp; My promise to you
+
+- **Your style, your results.** Simple, efficient tools that make the work easier, so you can prep your sets your way.
+- **Only what you really need.** No guessed results, no features made up to fill a list. Every tool starts from real data and from what you actually need when prepping a set.
+- **Artists come first.** You won't find rippers here. If you love a track, support whoever made it.
+
+<br>
+
+## ⋆˙⟡ &nbsp; Let's build this together
+
+What's the most annoying part of preparing your sets? Tell me on [Instagram](https://www.instagram.com/scratch.smith/) or [X](https://x.com/ScratchSmith_). The next tool could start with your answer.
+
+And if you want to be here when the first one drops, **follow this profile.**
+
+<br>
+
+<p align="center"><b>See you in the booth</b> &nbsp; (=^･ω･^=)</p>
