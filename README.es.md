@@ -29,19 +29,21 @@ Yo también me cansé, así que empecé a fabricarme mis propias soluciones. Aqu
 
 ## ⋆˚✿˖° &nbsp; Lo que hay en el taller
 
-**Todavía no hay nada para descargar.** Estas tres están en marcha, y cada una llegará aquí cuando me fíe de ella para mis propias sesiones.
+**La primera ya está lista.** Las otras dos siguen en el taller, y cada una llegará aquí cuando me fíe de ella para mis propias sesiones.
 
 ### 🔍 Quality Analyzer
 > *«¿Este FLAC es un FLAC de verdad?»*
 
 Echa tus temas y mira cuáles parecen un MP3 disfrazado de archivo sin pérdida. También te enseña, de forma aproximada, cuánto pierdes al convertir un archivo, para que decidas sabiendo lo que haces.
 
-### 💿 CDJ Converter
+**[Descárgalo para Windows](https://github.com/ScratchSmith/quality-analyzer/releases/latest)** &nbsp;·&nbsp; [Mira cómo funciona](https://github.com/ScratchSmith/quality-analyzer/blob/main/README.es.md)
+
+### 💿 CDJ Converter &nbsp;<sub>en el taller</sub>
 > *«Pues en casa sonaba...»*
 
 Elige tus playlists de Rekordbox y llévate copias que los CDJ antiguos sí pueden leer. Tus archivos originales se quedan tal como están.
 
-### 🌸 Doujin Digger
+### 🌸 Doujin Digger &nbsp;<sub>en el taller</sub>
 > *«Quiero más música como esta, pero no sé dónde buscar.»*
 
 Busca música doujin e independiente por estilo, descubre artistas nuevos y hazte listas para escuchar con lo que te guste.
@@ -60,7 +62,7 @@ Busca música doujin e independiente por estilo, descubre artistas nuevos y hazt
 
 ¿Qué es lo que más pereza te da al preparar una sesión? Cuéntamelo por [Instagram](https://www.instagram.com/scratch.smith/) o [X](https://x.com/ScratchSmith_). La próxima herramienta puede empezar con tu respuesta.
 
-Y si quieres estar aquí cuando salga la primera, **sigue este perfil.**
+Y si quieres estar aquí cuando salga la siguiente, **sigue este perfil.**
 
 <br>
 

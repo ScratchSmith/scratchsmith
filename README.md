@@ -29,19 +29,21 @@ I got tired of it too, so I started building my own fixes. This is where I'll sh
 
 ## ⋆˚✿˖° &nbsp; What's on the workbench
 
-**Nothing to download just yet.** These three are in the works, and each one will land here when I'd trust it with my own set.
+**The first one is ready.** The other two are still on the bench, and each one will land here when I'd trust it with my own set.
 
 ### 🔍 Quality Analyzer
 > *"Is this FLAC really a FLAC?"*
 
 Drop in your tracks and see which ones look like an MP3 wearing a lossless costume. It can also show you roughly how much you lose when you convert a file, so you can decide with your eyes open.
 
-### 💿 CDJ Converter
+**[Download it for Windows](https://github.com/ScratchSmith/quality-analyzer/releases/latest)** &nbsp;·&nbsp; [See how it works](https://github.com/ScratchSmith/quality-analyzer)
+
+### 💿 CDJ Converter &nbsp;<sub>on the bench</sub>
 > *"It played fine at home..."*
 
 Pick your Rekordbox playlists and get copies that older CDJs can actually read. Your original files stay exactly as they are.
 
-### 🌸 Doujin Digger
+### 🌸 Doujin Digger &nbsp;<sub>on the bench</sub>
 > *"I want more like this, but I don't know where to look."*
 
 Search doujin and indie music by style, find new artists, and build listening lists from what you like.
@@ -60,7 +62,7 @@ Search doujin and indie music by style, find new artists, and build listening li
 
 What's the most annoying part of preparing your sets? Tell me on [Instagram](https://www.instagram.com/scratch.smith/) or [X](https://x.com/ScratchSmith_). The next tool could start with your answer.
 
-And if you want to be here when the first one drops, **follow this profile.**
+And if you want to be here when the next one drops, **follow this profile.**
 
 <br>
 
