@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://www.instagram.com/scratch.smith/">Instagram</a> &nbsp;·&nbsp;
   <a href="https://x.com/ScratchSmith_">X</a> &nbsp;·&nbsp;
+  <a href="https://www.patreon.com/ScratchSmith">Patreon</a> &nbsp;·&nbsp;
   <a href="README.md">Read it in English</a>
 </p>
 
